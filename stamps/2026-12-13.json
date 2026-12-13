@@ -1,0 +1,24 @@
+{
+ "ledgers": {
+  "capacity": {
+   "lines": 4,
+   "sha256": "31cb9dc6d1499dee0a3ee4d56e1d45bc4b02878240b96ed874829f068cbb5c9f"
+  },
+  "demand_index": {
+   "lines": 4,
+   "sha256": "03e0129f5e5d93dcfc22dddf1081424310eccf6d07e01234ebb11270fc001761"
+  },
+  "nowcast_preview": {
+   "lines": 2,
+   "sha256": "6e64d4dfc0a27e3b7223d29ce161b074a00eadd83c63ab4eb5141e1e6d08c016"
+  },
+  "tsa_forecast": {
+   "lines": 17,
+   "sha256": "6c738c7529a87f11c217f00b24847d0580f7f5ea21c2ae359c87145d7018e257"
+  }
+ },
+ "prev_root": "db0ec62ef44ca4b5045dc96594ea6708515944e8dab524b0dfe99f6073212174",
+ "root": "d2534d0f205cc9e4c9c8f9c43c092e98a55f8ec836fa96ebc26554deefbb7c7a",
+ "stamped_at": "2026-12-13T15:30:45+00:00",
+ "version": 1
+}
